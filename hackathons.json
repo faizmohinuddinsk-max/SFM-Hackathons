@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:29:39.034Z",
+  "updated": "2026-11-30T02:06:24.065Z",
   "hackathons": [
     {
       "title": "HCLTech AMPlified Season 2 Cybersecurity Hackathon",
@@ -11,11 +11,11 @@
       "prize": "TBA",
       "event_date": "2026-12-04",
       "days_left": "Registration open",
-      "eligibility": "Students graduating in 2028",
+      "eligibility": "All eligible college students",
       "category": "Undergraduate",
       "domain": "Cybersecurity",
       "url": "https://internshala.com/competitions/hcltech-amplified-season-2-cybersecurity",
-      "summary": "This cybersecurity competition features aptitude testing, a CTF assessment, and a project development stage. It offers students graduating in 2028 a platform to demonstrate practical security skills."
+      "summary": "HCLTech AMPlified Season 2 is a nationwide cybersecurity hackathon featuring aptitude assessments, CTF challenges, and practical project stages. Participants advance through selective rounds culminating in a multi-week final hackathon."
     },
     {
       "title": "BUILD 4 ALL",
@@ -83,19 +83,19 @@
     },
     {
       "title": "Protocol Zero: Boot | Hack | CTF 2026–27",
-      "organizer": "IIT Madras",
-      "mode": "Offline",
-      "city": "Chennai",
-      "state": "Tamil Nadu",
-      "location": "Shiv Nadar University, Chennai",
+      "organizer": "IIT Madras, MeitY, IIITDM Kancheepuram, VIT-AP University, Shiv Nadar University",
+      "mode": "Online",
+      "city": "",
+      "state": "",
+      "location": "Online",
       "prize": "₹6 Lakh Prizes + Paid Internships",
       "event_date": "2026-12-05",
       "days_left": "Registration open",
-      "eligibility": "Undergraduate and Postgraduate students from recognised institutions across India",
+      "eligibility": "Undergraduate and postgraduate students (aged 18+) in teams of 2–3 from recognized institutions in India",
       "category": "Undergraduate",
       "domain": "Cybersecurity",
       "url": "https://www.youtube.com/watch?v=MiT9hNIB7Os",
-      "summary": "Protocol Zero is a national-level cybersecurity competition featuring bootcamps, online hackathons, and Capture The Flag challenges. Participants get hands-on experience in applied cryptography, identifying vulnerabilities, and developing practical security solutions."
+      "summary": "Protocol Zero is a multi-stage national cybersecurity competition involving an online mini-CTF, bootcamps, and a two-month hackathon focused on applied cryptography and security vulnerabilities. Participants solve real-world ethical hacking challenges with opportunities to earn cash rewards and summer internships."
     },
     {
       "title": "UGREEN Hackathon 2026",
@@ -176,6 +176,22 @@
       "domain": "Cybersecurity",
       "url": "https://www.dsci.in/content/hackathon-2026",
       "summary": "The 10th edition of DSCI's flagship Capture The Flag competition held alongside the Annual Information Security Summit in New Delhi. Participants tackle real-world security challenges spanning GenAI, digital forensics, cloud security, and cryptography."
+    },
+    {
+      "title": "HackOdisha 6.0",
+      "organizer": "Webwiz, NIT Rourkela",
+      "mode": "Online",
+      "city": "",
+      "state": "",
+      "location": "Online",
+      "prize": "₹55,000",
+      "event_date": "2026-12-11",
+      "days_left": "Registration open",
+      "eligibility": "Open to students",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://eventsphare.in/events/category/hackathons",
+      "summary": "HackOdisha 6.0 is a 36-hour online hackathon organized by Webwiz at NIT Rourkela. The event features open-innovation tracks where participants collaborate to build software solutions."
     },
     {
       "title": "QNX Global Hackathon 2026",
@@ -288,6 +304,38 @@
       "domain": "Software",
       "url": "https://internshala.com/competitions/hackathons",
       "summary": "An online developer event focusing on cloud-native application development using AWS. Participants construct scalable, cloud-based applications to address complex technical challenges."
+    },
+    {
+      "title": "OVERCLOCK 2027",
+      "organizer": "FCRIT",
+      "mode": "Offline",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "location": "FCRIT, Vashi, Navi Mumbai",
+      "prize": "TBA",
+      "event_date": "2027-01-29",
+      "days_left": "Registration open",
+      "eligibility": "Engineering students",
+      "category": "Undergraduate",
+      "domain": "Hardware",
+      "url": "https://www.instagram.com/popular/embedded-hackathon",
+      "summary": "OVERCLOCK 2027 is a hands-on hackathon focused on hardware engineering, embedded systems, and practical technical solutions. Participants build and demonstrate prototypes addressing real-world engineering challenges."
+    },
+    {
+      "title": "REFRACT 1.0",
+      "organizer": "University of Engineering and Management, Kolkata",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "University of Engineering and Management, Kolkata",
+      "prize": "$540",
+      "event_date": "2027-01-29",
+      "days_left": "Applications open",
+      "eligibility": "Open to undergraduate and engineering students",
+      "category": "Undergraduate",
+      "domain": "Other",
+      "url": "https://eventopia.in/events/state/west-bengal",
+      "summary": "REFRACT 1.0 is an in-person hackathon hosted at the University of Engineering and Management campus in Kolkata. Student teams develop tech projects across diverse domains like Data Science, IoT, and Space Tech."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
