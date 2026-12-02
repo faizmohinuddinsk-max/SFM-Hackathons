@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-30T02:06:24.065Z",
+  "updated": "2026-12-02T16:19:49.149Z",
   "hackathons": [
+    {
+      "title": "Homingo Hack Days",
+      "organizer": "Homingo",
+      "mode": "Online",
+      "city": "",
+      "state": "",
+      "location": "Online",
+      "prize": "TBA",
+      "event_date": "2026-12-03",
+      "days_left": "Registration open",
+      "eligibility": "Students and early-career developers across India",
+      "category": "Undergraduate",
+      "domain": "AI/ML",
+      "url": "https://allhackathons.com",
+      "summary": "Homingo Hack Days is a free online AI engineering hackathon for students and early-career developers across India. It challenges participants to build and ship practical AI projects over a month-long period."
+    },
     {
       "title": "HCLTech AMPlified Season 2 Cybersecurity Hackathon",
       "organizer": "HCLTech",
@@ -194,6 +210,22 @@
       "summary": "HackOdisha 6.0 is a 36-hour online hackathon organized by Webwiz at NIT Rourkela. The event features open-innovation tracks where participants collaborate to build software solutions."
     },
     {
+      "title": "TCS CodeVita Season 14",
+      "organizer": "TCS",
+      "mode": "Online",
+      "city": "",
+      "state": "",
+      "location": "Online",
+      "prize": "$20k prize pool",
+      "event_date": "2026-12-11",
+      "days_left": "Registration open",
+      "eligibility": "Engineering and technology students graduating in 2027-2030 batches",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://thita.ai/blog/interview/hackathons-2026-2027-calendar-india-global",
+      "summary": "TCS CodeVita Season 14 is a global coding competition featuring multiple assessment rounds including pre-qualifiers and national finals. It provides engineering students an opportunity to win prizes from a $20,000 pool and earn recruitment certificates."
+    },
+    {
       "title": "QNX Global Hackathon 2026",
       "organizer": "Devpost",
       "mode": "Online",
@@ -331,11 +363,11 @@
       "prize": "$540",
       "event_date": "2027-01-29",
       "days_left": "Applications open",
-      "eligibility": "Open to undergraduate and engineering students",
+      "eligibility": "College and university students",
       "category": "Undergraduate",
-      "domain": "Other",
+      "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is an in-person hackathon hosted at the University of Engineering and Management campus in Kolkata. Student teams develop tech projects across diverse domains like Data Science, IoT, and Space Tech."
+      "summary": "REFRACT 1.0 is a student hackathon hosted at the University of Engineering and Management in Kolkata. The competition brings together student developers to innovate and solve real-world problems."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
