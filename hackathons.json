@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:19:49.149Z",
+  "updated": "2026-12-03T20:39:41.450Z",
   "hackathons": [
     {
       "title": "Homingo Hack Days",
@@ -258,6 +258,22 @@
       "summary": "The PayPal AI Hackathon 2026 is an online competition focusing on artificial intelligence and machine learning technologies. Participants build intelligent applications to compete for a $25,000 prize pool."
     },
     {
+      "title": "Founders' House Kolkata",
+      "organizer": "Founders' House Kolkata",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "OFFBEAT CCU, Kolkata",
+      "prize": "TBA",
+      "event_date": "2026-12-17",
+      "days_left": "Applications closed",
+      "eligibility": "Open to students and developers",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://eventopia.in/events/state/west-bengal",
+      "summary": "Founders' House Kolkata is an offline hackathon taking place at OFFBEAT CCU in Kolkata. Participants collaborate over four days to create innovative technology solutions."
+    },
+    {
       "title": "BlackPanda Labs CTF 2026",
       "organizer": "BlackPanda Labs Foundation",
       "mode": "Online",
@@ -360,14 +376,14 @@
       "city": "Kolkata",
       "state": "West Bengal",
       "location": "University of Engineering and Management, Kolkata",
-      "prize": "$540",
+      "prize": "TBA",
       "event_date": "2027-01-29",
       "days_left": "Applications open",
-      "eligibility": "College and university students",
+      "eligibility": "Open to college and university students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a student hackathon hosted at the University of Engineering and Management in Kolkata. The competition brings together student developers to innovate and solve real-world problems."
+      "summary": "REFRACT 1.0 is a three-day hackathon hosted at the University of Engineering and Management in Kolkata. The event brings together student innovators to build and present software projects."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
