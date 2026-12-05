@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-03T20:39:41.450Z",
+  "updated": "2026-12-05T02:35:39.461Z",
   "hackathons": [
-    {
-      "title": "Homingo Hack Days",
-      "organizer": "Homingo",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "TBA",
-      "event_date": "2026-12-03",
-      "days_left": "Registration open",
-      "eligibility": "Students and early-career developers across India",
-      "category": "Undergraduate",
-      "domain": "AI/ML",
-      "url": "https://allhackathons.com",
-      "summary": "Homingo Hack Days is a free online AI engineering hackathon for students and early-career developers across India. It challenges participants to build and ship practical AI projects over a month-long period."
-    },
-    {
-      "title": "HCLTech AMPlified Season 2 Cybersecurity Hackathon",
-      "organizer": "HCLTech",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "TBA",
-      "event_date": "2026-12-04",
-      "days_left": "Registration open",
-      "eligibility": "All eligible college students",
-      "category": "Undergraduate",
-      "domain": "Cybersecurity",
-      "url": "https://internshala.com/competitions/hcltech-amplified-season-2-cybersecurity",
-      "summary": "HCLTech AMPlified Season 2 is a nationwide cybersecurity hackathon featuring aptitude assessments, CTF challenges, and practical project stages. Participants advance through selective rounds culminating in a multi-week final hackathon."
-    },
     {
       "title": "BUILD 4 ALL",
       "organizer": "CS4ALL",
@@ -83,19 +51,19 @@
     },
     {
       "title": "Protocol Zero: Boot | Hack | CTF",
-      "organizer": "ISEA Project, MeitY, Government of India",
+      "organizer": "IIT Madras",
       "mode": "Offline",
       "city": "Chennai",
-      "state": "Tamil Nadu",
+      "state": "",
       "location": "Shiv Nadar University, Chennai",
-      "prize": "TBA",
+      "prize": "₹10,00,000 cash prize pool",
       "event_date": "2026-12-05",
       "days_left": "Registration open",
-      "eligibility": "Open to students, cybersecurity learners, and professionals",
-      "category": "Government",
+      "eligibility": "Currently enrolled undergraduate and postgraduate students (aged 18+) from recognised institutions across India",
+      "category": "Undergraduate",
       "domain": "Cybersecurity",
-      "url": "https://www.facebook.com/SSOIndia2/posts/protocol-zero-boot-hack-ctf-where-cryptography-meets-codeready-to-challenge-your/1152898594272481",
-      "summary": "A national-level cybersecurity initiative offering hands-on training in applied cryptography, security vulnerability detection, and CTF challenges. Top participants earn cash rewards and summer internship opportunities starting May 2027."
+      "url": "https://www.startupgrantsindia.com/competitions/protocol-zero-boot-hack-ctf",
+      "summary": "Protocol Zero is a multi-stage national cybersecurity competition featuring an online Mini-CTF, hands-on bootcamp, hackathon, and onsite final CTF. Participants gain experience in applied cryptography, vulnerability discovery, and real-world security challenges."
     },
     {
       "title": "Protocol Zero: Boot | Hack | CTF 2026–27",
@@ -259,7 +227,7 @@
     },
     {
       "title": "Founders' House Kolkata",
-      "organizer": "Founders' House Kolkata",
+      "organizer": "Founders' House",
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
@@ -271,7 +239,7 @@
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "Founders' House Kolkata is an offline hackathon taking place at OFFBEAT CCU in Kolkata. Participants collaborate over four days to create innovative technology solutions."
+      "summary": "Founders' House Kolkata is an offline multi-day hackathon held at OFFBEAT CCU in West Bengal. It provides a collaborative environment for technology builders to develop and present innovative software projects."
     },
     {
       "title": "BlackPanda Labs CTF 2026",
@@ -386,6 +354,22 @@
       "summary": "REFRACT 1.0 is a three-day hackathon hosted at the University of Engineering and Management in Kolkata. The event brings together student innovators to build and present software projects."
     },
     {
+      "title": "REFRACT 1.0 Hackathon",
+      "organizer": "University of Engineering and Management (UEM), Kolkata",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "University of Engineering and Management (UEM), Newtown, Kolkata",
+      "prize": "$540",
+      "event_date": "2027-01-30",
+      "days_left": "Registration open",
+      "eligibility": "Undergraduate and Engineering Students",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://techsnap.in/hackathons/city/kolkata",
+      "summary": "REFRACT 1.0 is a multi-disciplinary hackathon hosted by the University of Engineering and Management in Kolkata. The event invites engineering students to collaborate and build solutions in domains such as data science, IoT, and space tech."
+    },
+    {
       "title": "HACKSPRINT 3.0 2027",
       "organizer": "KAHE, Coimbatore",
       "mode": "Offline",
@@ -418,6 +402,22 @@
       "summary": "HackIndia Chennai Overdrive 2027 is an in-person hackathon held at Muthayammal Engineering College. Teams focus on building solutions using AI/ML, Web3, and Generative AI technologies."
     },
     {
+      "title": "INCEPTRIX 3.0",
+      "organizer": "JAIN University",
+      "mode": "Offline",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "location": "JAIN University, Bengaluru",
+      "prize": "₹2.5 lakh",
+      "event_date": "2027-02-19",
+      "days_left": "Registration open",
+      "eligibility": "Open to students",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://www.instagram.com/popular/hackathons-december-2026",
+      "summary": "INCEPTRIX 3.0 is a multi-stage student competition featuring an online preliminary round and an offline finale at JAIN University. The event aims to foster innovation, technology, and practical engineering solutions."
+    },
+    {
       "title": "Diversion 2k27",
       "organizer": "IEM-ACM Student Chapter",
       "mode": "Offline",
@@ -435,19 +435,19 @@
     },
     {
       "title": "Mailam Builds’27",
-      "organizer": "Mailam Engineering College (MEC)",
+      "organizer": "Mailam Engineering College",
       "mode": "Offline",
       "city": "Mailam",
       "state": "Tamil Nadu",
-      "location": "Mailam Engineering College (MEC)",
+      "location": "Mailam Engineering College, Tamil Nadu",
       "prize": "TBA",
       "event_date": "2027-03-12",
       "days_left": "Registration open",
-      "eligibility": "Open to engineering students and developers",
+      "eligibility": "Open to student teams of 2–4 members",
       "category": "Undergraduate",
       "domain": "AI/ML",
-      "url": "https://hackindia.org/hackathons",
-      "summary": "Mailam Builds’27 is an offline hackathon conducted at Mailam Engineering College. Student builders work on real-world projects centered around Blockchain, Web3, and AI technologies."
+      "url": "https://www.instagram.com/popular/hackathons-december-2026",
+      "summary": "Mailam Builds’27 is an offline student hackathon hosted at Mailam Engineering College in Tamil Nadu. The challenge focuses on AI/ML, Generative AI, blockchain, cloud computing, and open innovation."
     }
   ]
 }
