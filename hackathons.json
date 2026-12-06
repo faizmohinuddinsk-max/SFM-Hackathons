@@ -1,86 +1,6 @@
 {
-  "updated": "2026-12-05T02:35:39.461Z",
+  "updated": "2026-12-06T01:50:36.826Z",
   "hackathons": [
-    {
-      "title": "BUILD 4 ALL",
-      "organizer": "CS4ALL",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "Non-monetary prizes",
-      "event_date": "2026-12-05",
-      "days_left": "Registration open",
-      "eligibility": "Students",
-      "category": "Undergraduate",
-      "domain": "Software",
-      "url": "https://devpost.com/c/artificial-intelligence",
-      "summary": "BUILD 4 ALL is an online hackathon encouraging students to develop creative tech projects. Participants compete virtually to build functional software solutions and earn non-monetary recognition."
-    },
-    {
-      "title": "SSOIndia Cybersecurity Hackathon and CTF",
-      "organizer": "SSOIndia",
-      "mode": "Offline",
-      "city": "Chennai",
-      "state": "Tamil Nadu",
-      "location": "Shiv Nadar University, Chennai",
-      "prize": "Total Cash Prizes: ₹10,00,000",
-      "event_date": "2026-12-05",
-      "days_left": "Registration open",
-      "eligibility": "Students competing in teams of 2–3 members",
-      "category": "Undergraduate",
-      "domain": "Cybersecurity",
-      "url": "https://www.facebook.com/SSOIndia2/posts/%F0%9D%97%A3%F0%9D%97%BF%F0%9D%97%BC%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%B9-%F0%9D%97%AD%F0%9D%97%BF%F0%9D%97%BC-%F0%9D%97%95%F0%9D%97%BC%F0%9D%97%BC%F0%9D%98%81-%F0%9D%97%9B%F0%9D%97%AE%F0%9D%97%B0%F0%9D%97%B8-%F0%9D%97%96%F0%9D%97%A7%F0%9D%97%99-%F0%9D%97AA%F0%9D%97%B5%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%97%96%F0%9D%97%BF%F0%9D%98%86%F0%9D%97%BD%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%B4%F0%9D%97%BF%F0%9D%97%AE%F0%9D%97%BD%F0%9D%97%B5%F0%9D%98%86-%F0%9D%97%A0%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81%F0%9D%98%80-%F0%9D%97%96%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%B2ready-to-explore-the-se/1150509181178089",
-      "summary": "This multi-stage cybersecurity competition features an online Mini-CTF, bootcamp, online hackathon, and a final onsite CTF challenge. Participants test their technical skills to design secure, privacy-preserving communication systems."
-    },
-    {
-      "title": "MNIT Jaipur Student Hackathon 2026",
-      "organizer": "MIIC",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "TBA",
-      "event_date": "2026-12-05",
-      "days_left": "Registration open",
-      "eligibility": "Students",
-      "category": "Undergraduate",
-      "domain": "Software",
-      "url": "https://internshala.com/competitions/hackathons",
-      "summary": "MNIT Jaipur Student Hackathon 2026 is an online student hackathon hosted by MIIC. It aims to encourage young innovators to develop solutions for real-world problems."
-    },
-    {
-      "title": "Protocol Zero: Boot | Hack | CTF",
-      "organizer": "IIT Madras",
-      "mode": "Offline",
-      "city": "Chennai",
-      "state": "",
-      "location": "Shiv Nadar University, Chennai",
-      "prize": "₹10,00,000 cash prize pool",
-      "event_date": "2026-12-05",
-      "days_left": "Registration open",
-      "eligibility": "Currently enrolled undergraduate and postgraduate students (aged 18+) from recognised institutions across India",
-      "category": "Undergraduate",
-      "domain": "Cybersecurity",
-      "url": "https://www.startupgrantsindia.com/competitions/protocol-zero-boot-hack-ctf",
-      "summary": "Protocol Zero is a multi-stage national cybersecurity competition featuring an online Mini-CTF, hands-on bootcamp, hackathon, and onsite final CTF. Participants gain experience in applied cryptography, vulnerability discovery, and real-world security challenges."
-    },
-    {
-      "title": "Protocol Zero: Boot | Hack | CTF 2026–27",
-      "organizer": "IIT Madras, MeitY, IIITDM Kancheepuram, VIT-AP University, Shiv Nadar University",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "₹6 Lakh Prizes + Paid Internships",
-      "event_date": "2026-12-05",
-      "days_left": "Registration open",
-      "eligibility": "Undergraduate and postgraduate students (aged 18+) in teams of 2–3 from recognized institutions in India",
-      "category": "Undergraduate",
-      "domain": "Cybersecurity",
-      "url": "https://www.youtube.com/watch?v=MiT9hNIB7Os",
-      "summary": "Protocol Zero is a multi-stage national cybersecurity competition involving an online mini-CTF, bootcamps, and a two-month hackathon focused on applied cryptography and security vulnerabilities. Participants solve real-world ethical hacking challenges with opportunities to earn cash rewards and summer internships."
-    },
     {
       "title": "UGREEN Hackathon 2026",
       "organizer": "America UGREEN Limited",
@@ -168,14 +88,14 @@
       "city": "",
       "state": "",
       "location": "Online",
-      "prize": "₹55,000",
+      "prize": "₹55,000 prize pool",
       "event_date": "2026-12-11",
       "days_left": "Registration open",
       "eligibility": "Open to students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventsphare.in/events/category/hackathons",
-      "summary": "HackOdisha 6.0 is a 36-hour online hackathon organized by Webwiz at NIT Rourkela. The event features open-innovation tracks where participants collaborate to build software solutions."
+      "summary": "HackOdisha 6.0 is a 36-hour online hackathon featuring open-innovation tech tracks. Student developers build software solutions and compete for cash rewards."
     },
     {
       "title": "TCS CodeVita Season 14",
@@ -335,7 +255,7 @@
       "category": "Undergraduate",
       "domain": "Hardware",
       "url": "https://www.instagram.com/popular/embedded-hackathon",
-      "summary": "OVERCLOCK 2027 is a hands-on hackathon focused on hardware engineering, embedded systems, and practical technical solutions. Participants build and demonstrate prototypes addressing real-world engineering challenges."
+      "summary": "This hackathon focuses on hardware engineering, embedded systems, and practical engineering solutions. It brings together engineering students to build hands-on technical projects and prototypes."
     },
     {
       "title": "REFRACT 1.0",
@@ -370,6 +290,22 @@
       "summary": "REFRACT 1.0 is a multi-disciplinary hackathon hosted by the University of Engineering and Management in Kolkata. The event invites engineering students to collaborate and build solutions in domains such as data science, IoT, and space tech."
     },
     {
+      "title": "INCURSION 2027",
+      "organizer": "Dr. D. Y. Patil Institute of Technology",
+      "mode": "Offline",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "location": "Dr. D. Y. Patil Institute of Technology, Pimpri, Pune",
+      "prize": "₹2,00,000",
+      "event_date": "2027-01-30",
+      "days_left": "Registration open",
+      "eligibility": "Computer Science students, AI enthusiasts, and core engineering students",
+      "category": "Undergraduate",
+      "domain": "AI/ML",
+      "url": "https://www.hackathonradar.com/database/hackathon/incursion-2027-24-hour-national-level-hackathon-2026",
+      "summary": "INCURSION 2027 is a 24-hour national-level hackathon offering online preliminary rounds followed by an offline grand finale. It provides Computer Science and engineering students a platform to showcase creative technology solutions."
+    },
+    {
       "title": "HACKSPRINT 3.0 2027",
       "organizer": "KAHE, Coimbatore",
       "mode": "Offline",
@@ -391,15 +327,15 @@
       "mode": "Offline",
       "city": "Chennai",
       "state": "Tamil Nadu",
-      "location": "Muthayammal Engineering College",
+      "location": "Muthayammal Engineering College, Tamil Nadu",
       "prize": "TBA",
       "event_date": "2027-02-11",
       "days_left": "Registration open",
-      "eligibility": "Open to student builders and CS undergraduates",
+      "eligibility": "See event page",
       "category": "Undergraduate",
-      "domain": "AI/ML",
-      "url": "https://hackindia.org/hackathons",
-      "summary": "HackIndia Chennai Overdrive 2027 is an in-person hackathon held at Muthayammal Engineering College. Teams focus on building solutions using AI/ML, Web3, and Generative AI technologies."
+      "domain": "Software",
+      "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon hosting tech enthusiasts and student developers at Muthayammal Engineering College. Participants will tackle various technology tracks to build working prototypes."
     },
     {
       "title": "INCEPTRIX 3.0",
@@ -410,12 +346,12 @@
       "location": "JAIN University, Bengaluru",
       "prize": "₹2.5 lakh",
       "event_date": "2027-02-19",
-      "days_left": "Registration open",
-      "eligibility": "Open to students",
+      "days_left": "Registration open until 24 December 2026",
+      "eligibility": "Engineering and technology students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://www.instagram.com/popular/hackathons-december-2026",
-      "summary": "INCEPTRIX 3.0 is a multi-stage student competition featuring an online preliminary round and an offline finale at JAIN University. The event aims to foster innovation, technology, and practical engineering solutions."
+      "summary": "INCEPTRIX 3.0 features an online preliminary round followed by an offline finale at JAIN University. The event focuses on innovation, technology, and real-world engineering problem solving."
     },
     {
       "title": "Diversion 2k27",
@@ -442,12 +378,12 @@
       "location": "Mailam Engineering College, Tamil Nadu",
       "prize": "TBA",
       "event_date": "2027-03-12",
-      "days_left": "Registration open",
-      "eligibility": "Open to student teams of 2–4 members",
+      "days_left": "Registration open until 5 March 2027",
+      "eligibility": "Student teams of 2–4 members",
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://www.instagram.com/popular/hackathons-december-2026",
-      "summary": "Mailam Builds’27 is an offline student hackathon hosted at Mailam Engineering College in Tamil Nadu. The challenge focuses on AI/ML, Generative AI, blockchain, cloud computing, and open innovation."
+      "summary": "Mailam Builds’27 is a student coding competition focused on AI/ML, Generative AI, blockchain, and cloud computing. Teams work collaboratively to develop solutions and enhance their technical portfolios."
     }
   ]
 }
