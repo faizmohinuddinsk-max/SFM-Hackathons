@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-06T01:50:36.826Z",
+  "updated": "2026-12-07T01:58:19.747Z",
   "hackathons": [
-    {
-      "title": "UGREEN Hackathon 2026",
-      "organizer": "America UGREEN Limited",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "$46,000",
-      "event_date": "2026-12-06",
-      "days_left": "Registration open",
-      "eligibility": "Open to students and developers",
-      "category": "Undergraduate",
-      "domain": "Software",
-      "url": "https://internshala.com/competitions/hackathons",
-      "summary": "The UGREEN Hackathon 2026 is an online technology challenge hosted by America UGREEN Limited. Participants build innovative software solutions to compete for $46,000 in prizes."
-    },
     {
       "title": "Capture the Flag by DSCI",
       "organizer": "Data Security Council of India (DSCI)",
@@ -275,19 +259,19 @@
     },
     {
       "title": "REFRACT 1.0 Hackathon",
-      "organizer": "University of Engineering and Management (UEM), Kolkata",
+      "organizer": "University of Engineering and Management, Kolkata",
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
-      "location": "University of Engineering and Management (UEM), Newtown, Kolkata",
-      "prize": "$540",
+      "location": "University of Engineering and Management, Kolkata",
+      "prize": "₹45,000 in total",
       "event_date": "2027-01-30",
       "days_left": "Registration open",
-      "eligibility": "Undergraduate and Engineering Students",
+      "eligibility": "Undergraduate, postgraduate, and engineering students",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://techsnap.in/hackathons/city/kolkata",
-      "summary": "REFRACT 1.0 is a multi-disciplinary hackathon hosted by the University of Engineering and Management in Kolkata. The event invites engineering students to collaborate and build solutions in domains such as data science, IoT, and space tech."
+      "url": "https://techsnap.in/hackathons/refract-1-0-hackathon-b881152b",
+      "summary": "REFRACT 1.0 is a national-level hackathon hosted by UEM Kolkata featuring an online idea submission phase followed by an in-person grand finale. Developers build solutions across tracks including Data Science, IoT, and Space Tech."
     },
     {
       "title": "INCURSION 2027",
@@ -331,11 +315,11 @@
       "prize": "TBA",
       "event_date": "2027-02-11",
       "days_left": "Registration open",
-      "eligibility": "See event page",
+      "eligibility": "Open to students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon hosting tech enthusiasts and student developers at Muthayammal Engineering College. Participants will tackle various technology tracks to build working prototypes."
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline regional hackathon hosted at Muthayammal Engineering College in Tamil Nadu. The event brings student developers together to solve practical challenges across multiple technology tracks."
     },
     {
       "title": "INCEPTRIX 3.0",
