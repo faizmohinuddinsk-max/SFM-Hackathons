@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:58:19.747Z",
+  "updated": "2026-12-08T06:50:55.793Z",
   "hackathons": [
     {
       "title": "Capture the Flag by DSCI",
@@ -64,6 +64,22 @@
       "domain": "Cybersecurity",
       "url": "https://www.dsci.in/content/hackathon-2026",
       "summary": "The 10th edition of DSCI's flagship Capture The Flag competition held alongside the Annual Information Security Summit in New Delhi. Participants tackle real-world security challenges spanning GenAI, digital forensics, cloud security, and cryptography."
+    },
+    {
+      "title": "MakerSpark",
+      "organizer": "IEEE Sensors Council",
+      "mode": "Offline",
+      "city": "Thiruvananthapuram",
+      "state": "",
+      "location": "Thiruvananthapuram, India",
+      "prize": "TBA",
+      "event_date": "2026-12-09",
+      "days_left": "Registration open",
+      "eligibility": "Open to students and hardware developers",
+      "category": "Undergraduate",
+      "domain": "Hardware",
+      "url": "https://www.hackathonradar.com/discover/c/iot",
+      "summary": "MakerSpark is an in-person IoT and hardware hackathon taking place in Thiruvananthapuram. The event provides a platform for participants to prototype practical IoT hardware solutions."
     },
     {
       "title": "HackOdisha 6.0",
@@ -131,19 +147,19 @@
     },
     {
       "title": "Founders' House Kolkata",
-      "organizer": "Founders' House",
+      "organizer": "Founders' House Kolkata",
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
-      "location": "OFFBEAT CCU, Kolkata",
+      "location": "OFFBEAT CCU, Kolkata, West Bengal",
       "prize": "TBA",
       "event_date": "2026-12-17",
       "days_left": "Applications closed",
-      "eligibility": "Open to students and developers",
+      "eligibility": "Open to students and innovators",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "Founders' House Kolkata is an offline multi-day hackathon held at OFFBEAT CCU in West Bengal. It provides a collaborative environment for technology builders to develop and present innovative software projects."
+      "summary": "Founders' House Kolkata is an offline hackathon designed to foster startup innovation and product development. The multi-day event takes place at OFFBEAT CCU in Kolkata."
     },
     {
       "title": "BlackPanda Labs CTF 2026",
@@ -227,19 +243,19 @@
     },
     {
       "title": "OVERCLOCK 2027",
-      "organizer": "FCRIT",
+      "organizer": "IEEE",
       "mode": "Offline",
       "city": "Navi Mumbai",
-      "state": "Maharashtra",
+      "state": "",
       "location": "FCRIT, Vashi, Navi Mumbai",
       "prize": "TBA",
       "event_date": "2027-01-29",
       "days_left": "Registration open",
-      "eligibility": "Engineering students",
+      "eligibility": "Open to engineering students and technology enthusiasts",
       "category": "Undergraduate",
       "domain": "Hardware",
       "url": "https://www.instagram.com/popular/embedded-hackathon",
-      "summary": "This hackathon focuses on hardware engineering, embedded systems, and practical engineering solutions. It brings together engineering students to build hands-on technical projects and prototypes."
+      "summary": "OVERCLOCK 2027 is a two-day hardware engineering hackathon hosted at FCRIT in Navi Mumbai. It focuses on embedded systems development and practical engineering solutions."
     },
     {
       "title": "REFRACT 1.0",
@@ -255,7 +271,7 @@
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a three-day hackathon hosted at the University of Engineering and Management in Kolkata. The event brings together student innovators to build and present software projects."
+      "summary": "REFRACT 1.0 is a student hackathon hosted at the University of Engineering and Management in Kolkata. The event brings together student innovators to build original technology solutions."
     },
     {
       "title": "REFRACT 1.0 Hackathon",
@@ -314,12 +330,12 @@
       "location": "Muthayammal Engineering College, Tamil Nadu",
       "prize": "TBA",
       "event_date": "2027-02-11",
-      "days_left": "Registration open",
-      "eligibility": "Open to students",
+      "days_left": "Registration opens 10 Feb 2027",
+      "eligibility": "Open to college students and developers",
       "category": "Undergraduate",
-      "domain": "Software",
-      "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an offline regional hackathon hosted at Muthayammal Engineering College in Tamil Nadu. The event brings student developers together to solve practical challenges across multiple technology tracks."
+      "domain": "Other",
+      "url": "https://www.velona.in/blog/upcoming-ai-hackathons-india-2026",
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon taking place in Tamil Nadu. Participants will collaborate to build emerging technology projects across various tracks."
     },
     {
       "title": "INCEPTRIX 3.0",
