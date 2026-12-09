@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T06:50:55.793Z",
+  "updated": "2026-12-09T04:58:07.696Z",
   "hackathons": [
     {
       "title": "Capture the Flag by DSCI",
@@ -162,6 +162,22 @@
       "summary": "Founders' House Kolkata is an offline hackathon designed to foster startup innovation and product development. The multi-day event takes place at OFFBEAT CCU in Kolkata."
     },
     {
+      "title": "Founders' House Kolkata",
+      "organizer": "OFFBEAT CCU",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "OFFBEAT CCU, Kolkata",
+      "prize": "TBA",
+      "event_date": "2026-12-18",
+      "days_left": "Registration open",
+      "eligibility": "Open to students and developers",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://eventopia.in/events/state/west-bengal",
+      "summary": "Founders' House Kolkata is a three-day offline hackathon hosted at OFFBEAT CCU in Kolkata. Participants collaborate in teams to build technology projects and innovative software solutions."
+    },
+    {
       "title": "BlackPanda Labs CTF 2026",
       "organizer": "BlackPanda Labs Foundation",
       "mode": "Online",
@@ -306,6 +322,22 @@
       "summary": "INCURSION 2027 is a 24-hour national-level hackathon offering online preliminary rounds followed by an offline grand finale. It provides Computer Science and engineering students a platform to showcase creative technology solutions."
     },
     {
+      "title": "REFRACT 1.0",
+      "organizer": "University of Engineering and Management, Kolkata",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "University of Engineering and Management, Kolkata",
+      "prize": "TBA",
+      "event_date": "2027-01-30",
+      "days_left": "Registration open",
+      "eligibility": "Open to college students",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://eventopia.in/events/state/west-bengal",
+      "summary": "REFRACT 1.0 is a free two-day offline student hackathon organized at UEM Kolkata. The event focuses on bringing together student developers to design and build novel technical prototypes."
+    },
+    {
       "title": "HACKSPRINT 3.0 2027",
       "organizer": "KAHE, Coimbatore",
       "mode": "Offline",
@@ -352,6 +384,22 @@
       "domain": "Software",
       "url": "https://www.instagram.com/popular/hackathons-december-2026",
       "summary": "INCEPTRIX 3.0 features an online preliminary round followed by an offline finale at JAIN University. The event focuses on innovation, technology, and real-world engineering problem solving."
+    },
+    {
+      "title": "Symbiosis Skill Hackathon (SSH-2027)",
+      "organizer": "Symbiosis University of Applied Sciences (SUAS)",
+      "mode": "Offline",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "location": "Symbiosis University of Applied Sciences, Indore",
+      "prize": "TBA",
+      "event_date": "2027-02-22",
+      "days_left": "Registration open",
+      "eligibility": "Undergraduate and Postgraduate Students, including Engineering Students",
+      "category": "Undergraduate",
+      "domain": "AI/ML",
+      "url": "https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
+      "summary": "A 36-hour offline hackathon focusing on AI/ML innovation and technical implementation. Participants present PPT submissions and build scalable prototypes addressing real-world challenges."
     },
     {
       "title": "Diversion 2k27",
