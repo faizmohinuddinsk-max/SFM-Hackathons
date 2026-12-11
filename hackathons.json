@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-10T08:57:56.825Z",
+  "updated": "2026-12-11T10:31:14.406Z",
   "hackathons": [
-    {
-      "title": "ICPC India Regional: Chennai",
-      "organizer": "ICPC / SRM Institute",
-      "mode": "Offline",
-      "city": "Chennai",
-      "state": "Tamil Nadu",
-      "location": "SRM Institute",
-      "prize": "TBA",
-      "event_date": "2026-12-10",
-      "days_left": "Registration open",
-      "eligibility": "College students / Programming teams",
-      "category": "Undergraduate",
-      "domain": "Software",
-      "url": "https://thita.ai/blog/interview/hackathons-2026-2027-calendar-india-global",
-      "summary": "ICPC India Regional is a team programming competition hosted at SRM Institute in Chennai. Participating student teams compete by solving complex algorithmic problem statements."
-    },
     {
       "title": "HackOdisha 6.0",
       "organizer": "Webwiz, NIT Rourkela",
@@ -111,7 +95,7 @@
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "Founders' House Kolkata is a three-day offline hackathon hosted at OFFBEAT CCU in Kolkata. Participants collaborate in teams to build technology projects and innovative software solutions."
+      "summary": "Founders' House Kolkata is a three-day offline hackathon bringing together student developers and tech enthusiasts. Participants collaborate at OFFBEAT CCU to design and build innovative software solutions."
     },
     {
       "title": "BlackPanda Labs CTF 2026",
@@ -130,6 +114,22 @@
       "summary": "A free international online cybersecurity CTF competition organized to provide practical hands-on security education. Participants solve technical challenges individually or in teams to test their problem-solving and cybersecurity skills."
     },
     {
+      "title": "CTF – Capture The Flag at Shaastra 2027",
+      "organizer": "IIT Madras",
+      "mode": "Offline",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "location": "IIT Madras, Chennai",
+      "prize": "₹70,000 in cash",
+      "event_date": "2027-01-06",
+      "days_left": "Registration closed",
+      "eligibility": "Cybersecurity enthusiasts across India",
+      "category": "Undergraduate",
+      "domain": "Cybersecurity",
+      "url": "https://hack123.henryht.sh/en/h/ctf-shastra-2027",
+      "summary": "A Jeopardy-style capture-the-flag contest hosted at Shaastra 2027, the technical festival of IIT Madras. Teams compete across six technical categories including web exploitation, reverse engineering, binary exploitation, and cryptography."
+    },
+    {
       "title": "Hack United Online Hackathon",
       "organizer": "Hack United",
       "mode": "Online",
@@ -144,6 +144,22 @@
       "domain": "Software",
       "url": "https://devhunt.org/hackathons/students",
       "summary": "This free three-day online hackathon features workshops, mentors, and a secret theme track for participants to build software solutions. It is open to anyone aged 13 and above, providing a platform to collaborate and compete for prizes."
+    },
+    {
+      "title": "Hack United",
+      "organizer": "Hack United",
+      "mode": "Online",
+      "city": "",
+      "state": "",
+      "location": "Online",
+      "prize": "$25k+ in prizes",
+      "event_date": "2027-01-08",
+      "days_left": "Starts in 30 days",
+      "eligibility": "Open to anyone 13+",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://devhunt.org/hackathons/students#horizon-ai-hackathon-2027",
+      "summary": "This is a free three-day online hackathon featuring workshops, mentorship, and a secret theme track. It offers a platform for participants aged 13 and above to build innovative technology projects."
     },
     {
       "title": "HackIndia Originals- FIN//NEXT 2027",
@@ -299,11 +315,11 @@
       "prize": "TBA",
       "event_date": "2027-01-30",
       "days_left": "Registration open",
-      "eligibility": "Open to college students",
+      "eligibility": "Open to students and developers",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a free two-day offline student hackathon organized at UEM Kolkata. The event focuses on bringing together student developers to design and build novel technical prototypes."
+      "summary": "REFRACT 1.0 is a free two-day student hackathon hosted at the UEM Kolkata campus. The event invites engineering and computer science students to transform innovative ideas into functional technology solutions."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -335,7 +351,7 @@
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://www.velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "An offline AI hackathon bringing together students and developers to solve real-world problems. Participants collaborate in teams over two days to build innovative prototypes."
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon focusing on AI and emerging technology solutions. It provides Indian students and developers a platform to build hands-on collaborative projects."
     },
     {
       "title": "INCEPTRIX 3.0",
