@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-11T10:31:14.406Z",
+  "updated": "2026-12-12T10:41:25.272Z",
   "hackathons": [
-    {
-      "title": "HackOdisha 6.0",
-      "organizer": "Webwiz, NIT Rourkela",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "₹55,000 prize pool",
-      "event_date": "2026-12-11",
-      "days_left": "Registration open",
-      "eligibility": "Open to students",
-      "category": "Undergraduate",
-      "domain": "Software",
-      "url": "https://eventsphare.in/events/category/hackathons",
-      "summary": "HackOdisha 6.0 is a 36-hour online hackathon featuring open-innovation tech tracks. Student developers build software solutions and compete for cash rewards."
-    },
-    {
-      "title": "TCS CodeVita Season 14",
-      "organizer": "TCS",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "$20k prize pool",
-      "event_date": "2026-12-11",
-      "days_left": "Registration open",
-      "eligibility": "Engineering and technology students graduating in 2027-2030 batches",
-      "category": "Undergraduate",
-      "domain": "Software",
-      "url": "https://thita.ai/blog/interview/hackathons-2026-2027-calendar-india-global",
-      "summary": "TCS CodeVita Season 14 is a global coding competition featuring multiple assessment rounds including pre-qualifiers and national finals. It provides engineering students an opportunity to win prizes from a $20,000 pool and earn recruitment certificates."
-    },
     {
       "title": "QNX Global Hackathon 2026",
       "organizer": "Devpost",
@@ -119,7 +87,7 @@
       "mode": "Offline",
       "city": "Chennai",
       "state": "Tamil Nadu",
-      "location": "IIT Madras, Chennai",
+      "location": "IIT Madras",
       "prize": "₹70,000 in cash",
       "event_date": "2027-01-06",
       "days_left": "Registration closed",
@@ -127,7 +95,7 @@
       "category": "Undergraduate",
       "domain": "Cybersecurity",
       "url": "https://hack123.henryht.sh/en/h/ctf-shastra-2027",
-      "summary": "A Jeopardy-style capture-the-flag contest hosted at Shaastra 2027, the technical festival of IIT Madras. Teams compete across six technical categories including web exploitation, reverse engineering, binary exploitation, and cryptography."
+      "summary": "A Jeopardy-style capture-the-flag competition hosted as part of Shaastra 2027 at IIT Madras. Participants tackle challenges in web exploitation, OSINT, reverse engineering, binary exploitation, forensics, and cryptography across online and onsite rounds."
     },
     {
       "title": "Hack United Online Hackathon",
@@ -195,19 +163,19 @@
     },
     {
       "title": "TEKZITHON 2027 National Hardware Hackathon",
-      "organizer": "St. Peter's Engineering College",
+      "organizer": "St. Peter’s Engineering College",
       "mode": "Offline",
       "city": "Hyderabad",
       "state": "Telangana",
-      "location": "St. Peter's Engineering College, Maisammaguda, Hyderabad",
+      "location": "St. Peter’s Engineering College, Maisammaguda, Hyderabad",
       "prize": "Up to ₹75,000",
       "event_date": "2027-01-22",
       "days_left": "Registration open",
-      "eligibility": "Engineering students and hardware innovators from across India",
+      "eligibility": "Open to engineering students and teams of 1 to 4 members across India",
       "category": "Undergraduate",
       "domain": "Hardware",
       "url": "https://www.linkedin.com/posts/dr-saiteja-chopparapu-62515299_tekzithon2027-hardwarehackathon-36hourhackathon-activity-7535204185190088704-0lKQ",
-      "summary": "TEKZITHON 2027 is a 36-hour national hardware hackathon focused on building physical prototypes in embedded systems, IoT, robotics, and edge AI. Participants collaborate in teams to solve real-world engineering challenges across multiple electronics domains."
+      "summary": "TEKZITHON 2027 is a 36-hour national hardware hackathon focusing on IoT, robotics, edge computing, and embedded systems. Participants work in teams to design and present functional electronic prototypes and engineering solutions."
     },
     {
       "title": "AWS Hackathon 2027",
@@ -242,20 +210,20 @@
       "summary": "An online developer event focusing on cloud-native application development using AWS. Participants construct scalable, cloud-based applications to address complex technical challenges."
     },
     {
-      "title": "OVERCLOCK 2027",
-      "organizer": "IEEE",
+      "title": "Overclock 2027",
+      "organizer": "EESA, ISLE and IEEE Student Branch, FCRIT",
       "mode": "Offline",
       "city": "Navi Mumbai",
-      "state": "",
-      "location": "FCRIT, Vashi, Navi Mumbai",
-      "prize": "TBA",
+      "state": "Maharashtra",
+      "location": "FCRIT, Navi Mumbai",
+      "prize": "₹75,000 cash prize pool",
       "event_date": "2027-01-29",
-      "days_left": "Registration open",
-      "eligibility": "Open to engineering students and technology enthusiasts",
+      "days_left": "Registration open (apply by Dec 15, 2026)",
+      "eligibility": "Engineering students",
       "category": "Undergraduate",
       "domain": "Hardware",
-      "url": "https://www.instagram.com/popular/embedded-hackathon",
-      "summary": "OVERCLOCK 2027 is a two-day hardware engineering hackathon hosted at FCRIT in Navi Mumbai. It focuses on embedded systems development and practical engineering solutions."
+      "url": "https://www.instagram.com/p/Df8mgy1tAh2",
+      "summary": "Overclock 2027 is a 24-hour national-level hardware hackathon organized for engineering undergraduates. Shortlisted teams build physical prototypes on campus focusing on electronics, IoT, and robotics."
     },
     {
       "title": "REFRACT 1.0",
@@ -275,19 +243,19 @@
     },
     {
       "title": "REFRACT 1.0 Hackathon",
-      "organizer": "University Of Engineering And Management, Kolkata",
+      "organizer": "University of Engineering and Management, Kolkata",
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
-      "location": "University of Engineering and Management, Kolkata",
+      "location": "University of Engineering and Management (UEM), Newtown, Kolkata",
       "prize": "TBA",
       "event_date": "2027-01-30",
-      "days_left": "Applications close on 09 Jan 2027",
-      "eligibility": "Undergraduate, Engineering Students, Postgraduate, Arts, Commerce, Sciences & Others",
+      "days_left": "Registration open",
+      "eligibility": "Undergraduate, Postgraduate, and Engineering Students",
       "category": "Undergraduate",
-      "domain": "AI/ML",
+      "domain": "Software",
       "url": "https://techsnap.in/hackathons/refract-1-0-hackathon-b881152b",
-      "summary": "REFRACT 1.0 is a hackathon organized by the University of Engineering and Management, Kolkata featuring an online idea submission round followed by an offline grand finale. The event focuses on technological innovation across domains including AI, machine learning, robotics, IoT, and photonics."
+      "summary": "REFRACT 1.0 is an offline hackathon organized by the University of Engineering and Management in Kolkata. Participating teams submit their project ideas online before competing in the offline grand finale on campus."
     },
     {
       "title": "INCURSION 2027",
@@ -375,7 +343,7 @@
       "mode": "Offline",
       "city": "Indore",
       "state": "Madhya Pradesh",
-      "location": "Symbiosis University of Applied Sciences, Indore",
+      "location": "Symbiosis University of Applied Sciences (SUAS), Indore, Madhya Pradesh, India",
       "prize": "TBA",
       "event_date": "2027-02-22",
       "days_left": "Registration open",
@@ -383,7 +351,7 @@
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
-      "summary": "A 36-hour offline hackathon focusing on AI/ML innovation and technical implementation. Participants present PPT submissions and build scalable prototypes addressing real-world challenges."
+      "summary": "Symbiosis Skill Hackathon (SSH-2027) is a 36-hour offline event organized by SUAS Indore for student innovators. Participants will focus on innovation, technical implementation, and real-world impact using AI/ML technologies."
     },
     {
       "title": "Symbiosis Skill Hackathon 2027 (SSH-2027)",
@@ -407,15 +375,15 @@
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
-      "location": "IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata",
-      "prize": "$550",
+      "location": "IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal",
+      "prize": "TBA",
       "event_date": "2027-03-06",
       "days_left": "Registration open",
-      "eligibility": "Open to students and developers in teams of 1 to 4 members",
+      "eligibility": "Open to students in teams of 1 to 4 members",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://eventnews.in/upcoming-hackathons-in-india-2026",
-      "summary": "Diversion 2k27 is an annual student hackathon hosted by the IEM-ACM Student Chapter in Kolkata themed 'Grand Theft Kolkata'. It features tracks spanning AI, Web Development, Web3, AR/VR, and Cloud Computing."
+      "url": "https://techsnap.in/hackathons/diversion-2k27-8318db37",
+      "summary": "Diversion 2k27 is the annual flagship hackathon organized by the IEM-ACM Student Chapter at the Institute of Engineering & Management, Kolkata. The event brings together student developers to design and build software solutions during a two-day competition."
     },
     {
       "title": "Mailam Builds’27",
