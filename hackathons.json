@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:41:25.272Z",
+  "updated": "2026-12-13T08:49:28.375Z",
   "hackathons": [
     {
       "title": "QNX Global Hackathon 2026",
@@ -55,15 +55,15 @@
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
-      "location": "OFFBEAT CCU, Kolkata",
+      "location": "OFFBEAT CCU",
       "prize": "TBA",
       "event_date": "2026-12-18",
       "days_left": "Registration open",
-      "eligibility": "Open to students and developers",
+      "eligibility": "Open to college and university students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "Founders' House Kolkata is a three-day offline hackathon bringing together student developers and tech enthusiasts. Participants collaborate at OFFBEAT CCU to design and build innovative software solutions."
+      "summary": "Founders' House Kolkata is a free offline hackathon hosted at OFFBEAT CCU in Kolkata. The event provides a collaborative platform for student builders to develop innovative software solutions."
     },
     {
       "title": "BlackPanda Labs CTF 2026",
@@ -87,7 +87,7 @@
       "mode": "Offline",
       "city": "Chennai",
       "state": "Tamil Nadu",
-      "location": "IIT Madras",
+      "location": "IIT Madras, Chennai",
       "prize": "₹70,000 in cash",
       "event_date": "2027-01-06",
       "days_left": "Registration closed",
@@ -95,7 +95,7 @@
       "category": "Undergraduate",
       "domain": "Cybersecurity",
       "url": "https://hack123.henryht.sh/en/h/ctf-shastra-2027",
-      "summary": "A Jeopardy-style capture-the-flag competition hosted as part of Shaastra 2027 at IIT Madras. Participants tackle challenges in web exploitation, OSINT, reverse engineering, binary exploitation, forensics, and cryptography across online and onsite rounds."
+      "summary": "This Jeopardy-style cybersecurity competition is hosted as part of Shaastra 2027, the tech festival of IIT Madras. Participants tackle challenges in web exploitation, OSINT, reverse engineering, binary exploitation, forensics, and cryptography through an online qualifier leading to an in-person campus final."
     },
     {
       "title": "Hack United Online Hackathon",
@@ -178,6 +178,22 @@
       "summary": "TEKZITHON 2027 is a 36-hour national hardware hackathon focusing on IoT, robotics, edge computing, and embedded systems. Participants work in teams to design and present functional electronic prototypes and engineering solutions."
     },
     {
+      "title": "TEKZITHON 2027",
+      "organizer": "St. Peter’s Engineering College",
+      "mode": "Offline",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "location": "St. Peter’s Engineering College, Maisammaguda, Hyderabad",
+      "prize": "Up to ₹75,000",
+      "event_date": "2027-01-22",
+      "days_left": "Registration open",
+      "eligibility": "Open to engineering students and innovators in teams of 1 to 4 members",
+      "category": "Undergraduate",
+      "domain": "Hardware",
+      "url": "https://www.linkedin.com/posts/dr-saiteja-chopparapu-62515299_tekzithon2027-hardwarehackathon-36hourhackathon-activity-7535204185190088704-0lKQ",
+      "summary": "TEKZITHON 2027 is a 36-hour national hardware hackathon focused on engineering solutions in embedded systems, robotics, and IoT. Participants work in teams to design and build physical prototypes across various technical tracks."
+    },
+    {
       "title": "AWS Hackathon 2027",
       "organizer": "Amazon Web Services (AWS)",
       "mode": "Online",
@@ -210,20 +226,36 @@
       "summary": "An online developer event focusing on cloud-native application development using AWS. Participants construct scalable, cloud-based applications to address complex technical challenges."
     },
     {
-      "title": "Overclock 2027",
+      "title": "e-CESA 24-Hour Offline Hackathon",
+      "organizer": "e-CESA",
+      "mode": "Offline",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "location": "KJ Somaiya School of Engineering",
+      "prize": "₹3,50,000",
+      "event_date": "2027-01-28",
+      "days_left": "Registration open",
+      "eligibility": "Open to engineering and college students",
+      "category": "Undergraduate",
+      "domain": "Other",
+      "url": "https://www.instagram.com/popular/hackathon-registration",
+      "summary": "The e-CESA 24-hour offline hackathon challenges students to build technological innovations in the agritech domain. Participants compete in person at KJ Somaiya School of Engineering for a cash prize pool."
+    },
+    {
+      "title": "OVERCLOCK 2027",
       "organizer": "EESA, ISLE and IEEE Student Branch, FCRIT",
       "mode": "Offline",
       "city": "Navi Mumbai",
       "state": "Maharashtra",
-      "location": "FCRIT, Navi Mumbai",
+      "location": "FCRIT, Vashi, Navi Mumbai",
       "prize": "₹75,000 cash prize pool",
       "event_date": "2027-01-29",
-      "days_left": "Registration open (apply by Dec 15, 2026)",
-      "eligibility": "Engineering students",
+      "days_left": "Apply by Dec 15, 2026",
+      "eligibility": "Open to undergraduate engineering students",
       "category": "Undergraduate",
       "domain": "Hardware",
-      "url": "https://www.instagram.com/p/Df8mgy1tAh2",
-      "summary": "Overclock 2027 is a 24-hour national-level hardware hackathon organized for engineering undergraduates. Shortlisted teams build physical prototypes on campus focusing on electronics, IoT, and robotics."
+      "url": "https://devhunt.org/hackathons/hardware",
+      "summary": "OVERCLOCK 2027 is a 24-hour national-level hardware hackathon where students solder and assemble functional electronics prototypes on campus. The event emphasizes practical implementation in embedded systems, IoT, and robotics."
     },
     {
       "title": "REFRACT 1.0",
@@ -283,11 +315,11 @@
       "prize": "TBA",
       "event_date": "2027-01-30",
       "days_left": "Registration open",
-      "eligibility": "Open to students and developers",
+      "eligibility": "Open to college and university students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a free two-day student hackathon hosted at the UEM Kolkata campus. The event invites engineering and computer science students to transform innovative ideas into functional technology solutions."
+      "summary": "REFRACT 1.0 is a free offline hackathon held at the University of Engineering and Management campus in Kolkata. It brings together student developers to solve real-world problems through practical software development."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -306,6 +338,22 @@
       "summary": "HACKSPRINT 3.0 2027 is an offline hackathon hosted at KAHE, Coimbatore under the HackIndia initiative. Participating student teams collaborate to build and present software solutions over a two-day event."
     },
     {
+      "title": "HackSprint 3.0",
+      "organizer": "Karpagam Academy of Higher Education",
+      "mode": "Offline",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "location": "Karpagam Academy of Higher Education",
+      "prize": "TBA",
+      "event_date": "2027-02-05",
+      "days_left": "Registration open",
+      "eligibility": "Open to all college students nationwide",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://www.instagram.com/popular/hackathon-registration",
+      "summary": "HackSprint 3.0 is a national 36-hour offline hackathon held at Karpagam Academy of Higher Education. Student teams collaborate to develop technical projects and prototypes during the multi-day event."
+    },
+    {
       "title": "HackIndia Chennai Overdrive 2027",
       "organizer": "HackIndia",
       "mode": "Offline",
@@ -315,11 +363,11 @@
       "prize": "TBA",
       "event_date": "2027-02-11",
       "days_left": "Registration open",
-      "eligibility": "Indian students and developers",
+      "eligibility": "Students and developers",
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://www.velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon focusing on AI and emerging technology solutions. It provides Indian students and developers a platform to build hands-on collaborative projects."
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline AI hackathon held in Chennai. The event encourages participants to collaborate on innovative artificial intelligence solutions over two days."
     },
     {
       "title": "INCEPTRIX 3.0",
