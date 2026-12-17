@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:17:19.790Z",
+  "updated": "2026-12-17T01:31:28.459Z",
   "hackathons": [
     {
       "title": "Founders' House Kolkata",
@@ -19,19 +19,19 @@
     },
     {
       "title": "Founders' House Kolkata",
-      "organizer": "Founders' House",
+      "organizer": "Offbeat CCU",
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
       "location": "OFFBEAT CCU",
-      "prize": "TBA",
+      "prize": "Free",
       "event_date": "2026-12-18",
       "days_left": "Registration open",
-      "eligibility": "Open to students",
+      "eligibility": "Open to students and tech enthusiasts",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "Founders' House Kolkata is a multi-day offline hackathon held at OFFBEAT CCU in Kolkata. The event brings together student innovators to build and present technology projects."
+      "summary": "Founders' House Kolkata is an offline hackathon taking place at OFFBEAT CCU in Kolkata. The event brings together creators and developers to build innovative technology solutions."
     },
     {
       "title": "BlackPanda Labs CTF 2026",
@@ -279,15 +279,15 @@
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
-      "location": "University of Engineering and Management, Kolkata",
-      "prize": "TBA",
+      "location": "University of Engineering and Management (UEM), Newtown, Kolkata",
+      "prize": "Free",
       "event_date": "2027-01-30",
-      "days_left": "Registration open",
-      "eligibility": "Open to college and university students",
+      "days_left": "Apply by 9 Jan 2027",
+      "eligibility": "Open to students",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a free offline hackathon held at the University of Engineering and Management campus in Kolkata. It brings together student developers to solve real-world problems through practical software development."
+      "url": "https://techsnap.in/hackathons/genarrative-clash-814faa81",
+      "summary": "REFRACT 1.0 is an offline hackathon organized by UEM Kolkata in Newtown. Participants work in teams to solve technical challenges and build software applications."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -330,12 +330,28 @@
       "location": "Muthayammal Engineering College",
       "prize": "TBA",
       "event_date": "2027-02-11",
-      "days_left": "Registration open",
+      "days_left": "Registration open until 10 Feb 2027",
       "eligibility": "Open to Indian students and developers",
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://www.velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an in-person AI hackathon held at Muthayammal Engineering College. The event encourages students and developers to build innovative artificial intelligence prototypes over two days."
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline AI hackathon hosted at Muthayammal Engineering College in Chennai. The event brings together Indian students and developers to build innovative artificial intelligence solutions."
+    },
+    {
+      "title": "Minefesto 2K27",
+      "organizer": "TBA",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "Kolkata, West Bengal, India",
+      "prize": "Free",
+      "event_date": "2027-02-13",
+      "days_left": "Apply by 15 Jan 2027",
+      "eligibility": "Open to students",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://techsnap.in/hackathons/genarrative-clash-814faa81",
+      "summary": "Minefesto 2K27 is an offline hackathon hosted in Kolkata, West Bengal. It offers student developers a platform to collaborate and build innovative software projects."
     },
     {
       "title": "INCEPTRIX 3.0",
@@ -386,20 +402,36 @@
       "summary": "A 36-hour offline hackathon focusing on practical innovation and tech implementation using AI and machine learning. Teams compete to build scalable real-world solutions and present their projects to evaluators."
     },
     {
+      "title": "doubleSlash 5.0",
+      "organizer": "School of Mobile Computing & Communication",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal",
+      "prize": "Free",
+      "event_date": "2027-02-27",
+      "days_left": "Apply by 15 Jan 2027",
+      "eligibility": "Open to students",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://techsnap.in/hackathons/genarrative-clash-814faa81",
+      "summary": "doubleSlash 5.0 is an offline hackathon taking place at the School of Mobile Computing & Communication in Bidhannagar, Kolkata. Participants compete to develop software solutions within a limited timeframe."
+    },
+    {
       "title": "Diversion 2k27",
-      "organizer": "IEM-ACM Student Chapter",
+      "organizer": "Institute of Engineering & Management (IEM)",
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
       "location": "IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal",
-      "prize": "TBA",
+      "prize": "Free",
       "event_date": "2027-03-06",
-      "days_left": "Registration open",
-      "eligibility": "Open to students in teams of 1 to 4 members",
+      "days_left": "Apply by 10 Feb 2027",
+      "eligibility": "Open to students",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://techsnap.in/hackathons/diversion-2k27-8318db37",
-      "summary": "Diversion 2k27 is the annual flagship hackathon organized by the IEM-ACM Student Chapter at the Institute of Engineering & Management, Kolkata. The event brings together student developers to design and build software solutions during a two-day competition."
+      "url": "https://techsnap.in/hackathons/genarrative-clash-814faa81",
+      "summary": "Diversion 2k27 is an offline student hackathon held at the IEM Gurukul Building in Salt Lake Sector V, Kolkata. The event invites participants to solve complex problems using modern technology tools."
     },
     {
       "title": "Mailam Builds’27",
@@ -416,6 +448,22 @@
       "domain": "AI/ML",
       "url": "https://www.instagram.com/popular/hackathons-december-2026",
       "summary": "Mailam Builds’27 is a student coding competition focused on AI/ML, Generative AI, blockchain, and cloud computing. Teams work collaboratively to develop solutions and enhance their technical portfolios."
+    },
+    {
+      "title": "EDUC-A-THON '27",
+      "organizer": "Offbeat CCU",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "Offbeat CCU, Kolkata",
+      "prize": "Free",
+      "event_date": "2027-03-27",
+      "days_left": "Apply by 14 Mar 2027",
+      "eligibility": "Open to students",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://techsnap.in/hackathons/genarrative-clash-814faa81",
+      "summary": "EDUC-A-THON '27 is an offline hackathon conducted at Offbeat CCU in Kolkata. It provides a platform for student innovators to create software solutions."
     }
   ]
 }
