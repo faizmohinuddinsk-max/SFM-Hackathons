@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:31:28.459Z",
+  "updated": "2026-12-17T23:46:16.698Z",
   "hackathons": [
     {
       "title": "Founders' House Kolkata",
@@ -19,19 +19,19 @@
     },
     {
       "title": "Founders' House Kolkata",
-      "organizer": "Offbeat CCU",
+      "organizer": "OFFBEAT CCU",
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
-      "location": "OFFBEAT CCU",
+      "location": "OFFBEAT CCU, Kolkata",
       "prize": "Free",
       "event_date": "2026-12-18",
       "days_left": "Registration open",
-      "eligibility": "Open to students and tech enthusiasts",
+      "eligibility": "Open to students and developers",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "Founders' House Kolkata is an offline hackathon taking place at OFFBEAT CCU in Kolkata. The event brings together creators and developers to build innovative technology solutions."
+      "summary": "Founders' House Kolkata is a three-day hackathon held at OFFBEAT CCU in Kolkata. It brings together innovators to build creative technical solutions and present their projects."
     },
     {
       "title": "BlackPanda Labs CTF 2026",
@@ -55,15 +55,15 @@
       "mode": "Offline",
       "city": "Chennai",
       "state": "Tamil Nadu",
-      "location": "IIT Madras, Chennai",
-      "prize": "₹70,000 in cash",
+      "location": "IIT Madras",
+      "prize": "₹70,000",
       "event_date": "2027-01-06",
       "days_left": "Registration closed",
       "eligibility": "Cybersecurity enthusiasts across India",
       "category": "Undergraduate",
       "domain": "Cybersecurity",
       "url": "https://hack123.henryht.sh/en/h/ctf-shastra-2027",
-      "summary": "This Jeopardy-style cybersecurity competition is hosted as part of Shaastra 2027, the tech festival of IIT Madras. Participants tackle challenges in web exploitation, OSINT, reverse engineering, binary exploitation, forensics, and cryptography through an online qualifier leading to an in-person campus final."
+      "summary": "This Jeopardy-style capture-the-flag competition tests participants across web exploitation, OSINT, reverse engineering, binary exploitation, forensics, and cryptography. An online qualifier leads to an in-person final contest held at the IIT Madras campus in Chennai."
     },
     {
       "title": "Hack United Online Hackathon",
@@ -283,11 +283,11 @@
       "prize": "Free",
       "event_date": "2027-01-30",
       "days_left": "Apply by 9 Jan 2027",
-      "eligibility": "Open to students",
+      "eligibility": "Open to college students",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://techsnap.in/hackathons/genarrative-clash-814faa81",
-      "summary": "REFRACT 1.0 is an offline hackathon organized by UEM Kolkata in Newtown. Participants work in teams to solve technical challenges and build software applications."
+      "url": "https://techsnap.in/events/city/kolkata/open-source-events",
+      "summary": "REFRACT 1.0 is an offline hackathon organized by the University of Engineering and Management, Kolkata. Participants work collaboratively to solve problems and showcase open-source software projects."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -375,15 +375,15 @@
       "mode": "Offline",
       "city": "Indore",
       "state": "Madhya Pradesh",
-      "location": "Symbiosis University of Applied Sciences (SUAS), Indore, Madhya Pradesh, India",
+      "location": "Symbiosis University of Applied Sciences (SUAS), Indore",
       "prize": "TBA",
       "event_date": "2027-02-22",
       "days_left": "Registration open",
-      "eligibility": "Undergraduate and Postgraduate Students, including Engineering Students",
+      "eligibility": "Class 12, undergraduate, and postgraduate students",
       "category": "Undergraduate",
-      "domain": "AI/ML",
+      "domain": "Software",
       "url": "https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
-      "summary": "Symbiosis Skill Hackathon (SSH-2027) is a 36-hour offline event organized by SUAS Indore for student innovators. Participants will focus on innovation, technical implementation, and real-world impact using AI/ML technologies."
+      "summary": "Symbiosis Skill Hackathon 2027 is a 36-hour offline competition focused on technology-driven innovation and practical skill development. Participants collaborate in teams to build functional prototypes addressing real-world technical challenges."
     },
     {
       "title": "Symbiosis Skill Hackathon 2027 (SSH-2027)",
