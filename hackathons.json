@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:38:16.736Z",
+  "updated": "2026-12-24T00:38:56.107Z",
   "hackathons": [
     {
       "title": "Nexathon : Next Gen Hackathon",
@@ -95,7 +95,7 @@
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://newtonslobby.com",
-      "summary": "Winter of Code 6.0 is an online developer program welcoming student builders across AI, full-stack web, developer tools, and open-source software. Participants build practical applications starting January 10, 2027."
+      "summary": "Winter of Code 6.0 is an online developer event welcoming student builders to work on open-source software projects. Participants develop solutions across AI, full-stack web, and developer tools."
     },
     {
       "title": "GENISYS 2027 – Agentic AI Hackathon",
@@ -354,20 +354,20 @@
       "summary": "REFRACT 1.0 is an offline hackathon organized by the University of Engineering and Management, Kolkata. Participants submit initial ideas online before competing in the offline grand finale on campus."
     },
     {
-      "title": "INCURSION 2027",
-      "organizer": "Dr. D. Y. Patil Institute of Technology",
+      "title": "Incursion 2027",
+      "organizer": "Newton's Lobby",
       "mode": "Offline",
       "city": "Pune",
       "state": "Maharashtra",
-      "location": "Dr. D. Y. Patil Institute of Technology, Pimpri, Pune",
-      "prize": "₹2,00,000",
+      "location": "Pune",
+      "prize": "TBA",
       "event_date": "2027-01-30",
       "days_left": "Registration open",
-      "eligibility": "Computer Science students, AI enthusiasts, and core engineering students",
+      "eligibility": "Student squads",
       "category": "Undergraduate",
-      "domain": "AI/ML",
-      "url": "https://www.hackathonradar.com/database/hackathon/incursion-2027-24-hour-national-level-hackathon-2026",
-      "summary": "INCURSION 2027 is a 24-hour national-level hackathon offering online preliminary rounds followed by an offline grand finale. It provides Computer Science and engineering students a platform to showcase creative technology solutions."
+      "domain": "Cybersecurity",
+      "url": "https://newtonslobby.com",
+      "summary": "Incursion 2027 is a 24-hour offline hackathon hosted in Pune for student teams. Participants build high-reliability cybersecurity tools, enterprise SaaS systems, and applied AI workflows."
     },
     {
       "title": "REFRACT 1.0",
@@ -379,11 +379,11 @@
       "prize": "$540",
       "event_date": "2027-01-30",
       "days_left": "Registration open",
-      "eligibility": "Open to college and engineering students",
+      "eligibility": "Students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a student hackathon organized by the University of Engineering and Management in Kolkata. Participants collaborate over two days to develop innovative tech solutions."
+      "summary": "REFRACT 1.0 is a student hackathon hosted by the University of Engineering and Management in Kolkata. Participants collaborate over two days to build innovative technology solutions."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -423,15 +423,15 @@
       "mode": "Offline",
       "city": "Chennai",
       "state": "Tamil Nadu",
-      "location": "Muthayammal Engineering College, Chennai",
+      "location": "Muthayammal Engineering College",
       "prize": "TBA",
       "event_date": "2027-02-11",
-      "days_left": "Registration open",
+      "days_left": "Apply by 10 Feb 2027",
       "eligibility": "Indian students and developers",
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon focusing on AI and machine learning for Indian students and developers. The event brings together innovators in Chennai from February 11 to 12, 2027."
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon bringing together students and developers to work on artificial intelligence challenges. The event features hands-on prototyping and intensive collaboration over two days."
     },
     {
       "title": "Minefesto 2K27",
