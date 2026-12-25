@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-24T00:38:56.107Z",
+  "updated": "2026-12-25T00:33:41.856Z",
   "hackathons": [
-    {
-      "title": "Nexathon : Next Gen Hackathon",
-      "organizer": "Techsnap",
-      "mode": "Online",
-      "city": "",
-      "state": "",
-      "location": "Online",
-      "prize": "TBA",
-      "event_date": "2026-12-24",
-      "days_left": "Registration open",
-      "eligibility": "Students and developers",
-      "category": "Undergraduate",
-      "domain": "Software",
-      "url": "https://techsnap.in/hackathons/cybersecurity",
-      "summary": "Nexathon is an online hackathon highlighting next-generation technologies. Participants build and present modern software solutions to technical problems."
-    },
     {
       "title": "CTF – Capture The Flag at Shaastra 2027",
       "organizer": "IIT Madras",
@@ -95,7 +79,7 @@
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://newtonslobby.com",
-      "summary": "Winter of Code 6.0 is an online developer event welcoming student builders to work on open-source software projects. Participants develop solutions across AI, full-stack web, and developer tools."
+      "summary": "Winter of Code 6.0 is an online student hackathon focusing on open-source software, full-stack web apps, and developer tools. Participants build innovative projects with mentorship across AI and cloud technologies."
     },
     {
       "title": "GENISYS 2027 – Agentic AI Hackathon",
@@ -160,6 +144,22 @@
       "domain": "Hardware",
       "url": "https://devhunt.org/hackathons/hardware",
       "summary": "This 36-hour hackathon brings together student teams to design and construct physical prototypes addressing industry problem statements. It integrates hardware and software development for practical real-world engineering solutions."
+    },
+    {
+      "title": "SELECT Makeathon 2027",
+      "organizer": "School of Electrical Engineering (SELECT), VIT Vellore",
+      "mode": "Offline",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "location": "VIT Vellore, Vellore, Tamil Nadu",
+      "prize": "₹1,00,000 prize pool",
+      "event_date": "2027-01-19",
+      "days_left": "Registration open",
+      "eligibility": "Student teams and undergraduates",
+      "category": "Undergraduate",
+      "domain": "Hardware",
+      "url": "https://devhunt.org/hackathons/hardware",
+      "summary": "This is a 36-hour hardware-plus-software hackathon where student teams build working prototypes for industry problem statements. Participants get hands-on experience integrating physical embedded hardware with software solutions."
     },
     {
       "title": "Diversion 2k27",
@@ -379,11 +379,11 @@
       "prize": "$540",
       "event_date": "2027-01-30",
       "days_left": "Registration open",
-      "eligibility": "Students",
+      "eligibility": "Undergraduate engineering and college students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a student hackathon hosted by the University of Engineering and Management in Kolkata. Participants collaborate over two days to build innovative technology solutions."
+      "summary": "REFRACT 1.0 is a flagship hackathon hosted by the University of Engineering and Management, Kolkata. It brings student developers together to collaborate, solve technical challenges, and build practical software projects."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -426,12 +426,12 @@
       "location": "Muthayammal Engineering College",
       "prize": "TBA",
       "event_date": "2027-02-11",
-      "days_left": "Apply by 10 Feb 2027",
-      "eligibility": "Indian students and developers",
+      "days_left": "Registration open",
+      "eligibility": "Students and developers",
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon bringing together students and developers to work on artificial intelligence challenges. The event features hands-on prototyping and intensive collaboration over two days."
+      "summary": "HackIndia Chennai Overdrive 2027 is a two-day offline hackathon dedicated to artificial intelligence and machine learning innovation. Participating student teams build functional AI prototypes to address real-world technical challenges."
     },
     {
       "title": "Minefesto 2K27",
