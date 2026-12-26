@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:24:44.442Z",
+  "updated": "2026-12-26T23:53:19.697Z",
   "hackathons": [
     {
       "title": "CTF – Capture The Flag at Shaastra 2027",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Winter of Code 6.0",
-      "organizer": "Devfolio",
+      "organizer": "Newton's Lobby",
       "mode": "Online",
       "city": "",
       "state": "",
@@ -75,11 +75,11 @@
       "prize": "TBA",
       "event_date": "2027-01-10",
       "days_left": "Registration open",
-      "eligibility": "Student builders",
+      "eligibility": "Student builders across India",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://newtonslobby.com",
-      "summary": "Winter of Code 6.0 is an online developer initiative welcoming student builders across AI, full-stack web, developer tools, and open-source software. Participants build practical AI-assisted tools and software platforms."
+      "summary": "Winter of Code 6.0 is an online student hackathon welcoming builders across AI, full-stack web, developer tools, and open-source software. Participants build practical technology solutions and collaborate online via Devfolio."
     },
     {
       "title": "GENISYS 2027 – Agentic AI Hackathon",
@@ -379,11 +379,11 @@
       "prize": "TBA",
       "event_date": "2027-01-30",
       "days_left": "Registration open",
-      "eligibility": "Student squads",
+      "eligibility": "Student squads across India",
       "category": "Undergraduate",
       "domain": "Cybersecurity",
       "url": "https://newtonslobby.com",
-      "summary": "Incursion 2027 is a 24-hour offline hackathon hosted in Pune for student engineering squads. Participants design high-reliability cybersecurity tools, enterprise SaaS systems, and applied AI workflows."
+      "summary": "Incursion 2027 is a 24-hour offline hackathon held in Pune for student squads. Participants design high-reliability cybersecurity tools, enterprise SaaS systems, and applied AI workflows."
     },
     {
       "title": "REFRACT 1.0",
@@ -394,12 +394,12 @@
       "location": "University of Engineering and Management, Kolkata",
       "prize": "TBA",
       "event_date": "2027-01-30",
-      "days_left": "Applications open",
-      "eligibility": "Students",
+      "days_left": "Registration open",
+      "eligibility": "Undergraduate and engineering students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/city/kolkata/hackathons",
-      "summary": "REFRACT 1.0 is a free student hackathon organized by the University of Engineering and Management in Kolkata. It provides a platform for student teams to work on technical challenges and demonstrate their programming skills."
+      "summary": "REFRACT 1.0 is an offline student hackathon hosted by the University of Engineering and Management in Kolkata. The event brings together student participants to collaborate and build tech solutions over a multi-day competition."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -447,7 +447,7 @@
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an offline AI hackathon held at Muthayammal Engineering College. It provides a platform for student developers to collaborate and build solutions focused on artificial intelligence."
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon event focused on artificial intelligence innovations. Held at Muthayammal Engineering College, it brings together students and developers across India to build AI solutions."
     },
     {
       "title": "Minefesto 2K27",
