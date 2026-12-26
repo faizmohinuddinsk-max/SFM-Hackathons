@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:33:41.856Z",
+  "updated": "2026-12-26T00:24:44.442Z",
   "hackathons": [
     {
       "title": "CTF – Capture The Flag at Shaastra 2027",
@@ -15,7 +15,7 @@
       "category": "Undergraduate",
       "domain": "Cybersecurity",
       "url": "https://hack123.henryht.sh/en/h/ctf-shastra-2027",
-      "summary": "A Jeopardy-style capture-the-flag competition hosted as part of Shaastra 2027 at IIT Madras. Teams tackle challenges across web exploitation, OSINT, reverse engineering, binary exploitation, forensics, and cryptography."
+      "summary": "A Jeopardy-style capture-the-flag contest held as part of Shaastra 2027, challenging participants in web exploitation, reverse engineering, binary exploitation, and cryptography. An online qualifier is followed by an in-person final hosted on the IIT Madras campus in Chennai."
     },
     {
       "title": "Hack United Online Hackathon",
@@ -51,23 +51,23 @@
     },
     {
       "title": "NEX VERSE 2027 Hackathon",
-      "organizer": "N NEX – Official Tech Club of IEM",
+      "organizer": "Institute of Engineering & Management (IEM)",
       "mode": "Offline",
       "city": "Kolkata",
       "state": "West Bengal",
-      "location": "Institute of Engineering & Management (IEM), Sector V, Salt Lake, Kolkata, West Bengal",
+      "location": "Institute of Engineering & Management (IEM), Sector V, Salt Lake, Kolkata, West Bengal, India",
       "prize": "TBA",
       "event_date": "2027-01-09",
       "days_left": "Registration open",
-      "eligibility": "University students, developers, designers, and technology enthusiasts",
+      "eligibility": "Students only",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://internshala.com/competitions/nex-verse-2027-hackathon",
-      "summary": "NEX VERSE 2027 is an 8-hour offline hackathon organized by N NEX at IEM Kolkata in association with Major League Hacking. Participants collaborate to build innovative tech solutions for real-world challenges within a single day."
+      "url": "https://www.hackathonradar.com/database/hackathon/nex-verse-2027-hackathon",
+      "summary": "NEX VERSE 2027 is an enterprise-scale student hackathon hosted at IEM Kolkata. The event brings student developers together to collaborate and build tech solutions."
     },
     {
       "title": "Winter of Code 6.0",
-      "organizer": "Newton's Lobby",
+      "organizer": "Devfolio",
       "mode": "Online",
       "city": "",
       "state": "",
@@ -79,7 +79,7 @@
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://newtonslobby.com",
-      "summary": "Winter of Code 6.0 is an online student hackathon focusing on open-source software, full-stack web apps, and developer tools. Participants build innovative projects with mentorship across AI and cloud technologies."
+      "summary": "Winter of Code 6.0 is an online developer initiative welcoming student builders across AI, full-stack web, developer tools, and open-source software. Participants build practical AI-assisted tools and software platforms."
     },
     {
       "title": "GENISYS 2027 – Agentic AI Hackathon",
@@ -338,6 +338,22 @@
       "summary": "This 24-hour on-campus challenge invites shortlisted undergraduate teams to build working physical hardware prototypes. Participants focus on embedded systems and hardware engineering challenges."
     },
     {
+      "title": "Innerve 11th Edition",
+      "organizer": "Newton's Lobby",
+      "mode": "Offline",
+      "city": "",
+      "state": "",
+      "location": "India",
+      "prize": "TBA",
+      "event_date": "2027-01-29",
+      "days_left": "Registration open",
+      "eligibility": "Collegiate teams",
+      "category": "Undergraduate",
+      "domain": "AI/ML",
+      "url": "https://newtonslobby.com",
+      "summary": "Innerve 11th Edition is an intense physical build sprint bringing together collegiate teams from across India. The competition challenges participants to build innovative solutions spanning AI, Cyber Security, and FinTech."
+    },
+    {
       "title": "REFRACT 1.0 Hackathon",
       "organizer": "University of Engineering and Management, Kolkata",
       "mode": "Offline",
@@ -367,7 +383,7 @@
       "category": "Undergraduate",
       "domain": "Cybersecurity",
       "url": "https://newtonslobby.com",
-      "summary": "Incursion 2027 is a 24-hour offline hackathon hosted in Pune for student teams. Participants build high-reliability cybersecurity tools, enterprise SaaS systems, and applied AI workflows."
+      "summary": "Incursion 2027 is a 24-hour offline hackathon hosted in Pune for student engineering squads. Participants design high-reliability cybersecurity tools, enterprise SaaS systems, and applied AI workflows."
     },
     {
       "title": "REFRACT 1.0",
@@ -376,14 +392,14 @@
       "city": "Kolkata",
       "state": "West Bengal",
       "location": "University of Engineering and Management, Kolkata",
-      "prize": "$540",
+      "prize": "TBA",
       "event_date": "2027-01-30",
-      "days_left": "Registration open",
-      "eligibility": "Undergraduate engineering and college students",
+      "days_left": "Applications open",
+      "eligibility": "Students",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a flagship hackathon hosted by the University of Engineering and Management, Kolkata. It brings student developers together to collaborate, solve technical challenges, and build practical software projects."
+      "url": "https://eventopia.in/events/city/kolkata/hackathons",
+      "summary": "REFRACT 1.0 is a free student hackathon organized by the University of Engineering and Management in Kolkata. It provides a platform for student teams to work on technical challenges and demonstrate their programming skills."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -427,11 +443,11 @@
       "prize": "TBA",
       "event_date": "2027-02-11",
       "days_left": "Registration open",
-      "eligibility": "Students and developers",
+      "eligibility": "Indian students and developers",
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is a two-day offline hackathon dedicated to artificial intelligence and machine learning innovation. Participating student teams build functional AI prototypes to address real-world technical challenges."
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline AI hackathon held at Muthayammal Engineering College. It provides a platform for student developers to collaborate and build solutions focused on artificial intelligence."
     },
     {
       "title": "Minefesto 2K27",
@@ -512,6 +528,22 @@
       "domain": "Software",
       "url": "https://techsnap.in/hackathons/genarrative-clash-814faa81",
       "summary": "doubleSlash 5.0 is an offline hackathon taking place at the School of Mobile Computing & Communication in Bidhannagar, Kolkata. Participants compete to develop software solutions within a limited timeframe."
+    },
+    {
+      "title": "Hack On-Line Hackathon 2027",
+      "organizer": "Hack On-Line",
+      "mode": "Online",
+      "city": "",
+      "state": "",
+      "location": "Online",
+      "prize": "Participation certificate",
+      "event_date": "2027-02-27",
+      "days_left": "Registration open",
+      "eligibility": "Open to undergraduate, postgraduate, engineering students, professionals, and independent developers worldwide",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://techsnap.in/hackathons/hack-on-line-9df64076",
+      "summary": "Hack On-Line is an online hackathon focused on end-to-end building and deployment of working software solutions. Participants tackle released problem statements during a 24-hour live coding sprint."
     },
     {
       "title": "Diversion 2k27",
