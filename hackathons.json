@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:53:19.697Z",
+  "updated": "2026-12-28T00:08:20.363Z",
   "hackathons": [
     {
       "title": "CTF – Capture The Flag at Shaastra 2027",
@@ -296,14 +296,14 @@
       "city": "Kolkata",
       "state": "West Bengal",
       "location": "University of Engineering and Management, Kolkata",
-      "prize": "TBA",
+      "prize": "₹45,000",
       "event_date": "2027-01-29",
       "days_left": "Applications open",
-      "eligibility": "Open to college and university students",
+      "eligibility": "Open to college students",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a student hackathon hosted at the University of Engineering and Management in Kolkata. The event brings together student innovators to build original technology solutions."
+      "url": "https://eventopia.in/events/city/kolkata/hackathons",
+      "summary": "REFRACT 1.0 is an offline student hackathon organized by the University of Engineering and Management in Kolkata. Participants collaborate in teams to build innovative software solutions over a multi-day session."
     },
     {
       "title": "FCRIT On-Campus Hardware Hackathon",
@@ -434,6 +434,22 @@
       "summary": "HackSprint 3.0 is a national 36-hour offline hackathon held at Karpagam Academy of Higher Education. Student teams collaborate to develop technical projects and prototypes during the multi-day event."
     },
     {
+      "title": "Convergence-1.0",
+      "organizer": "JIS College of Engineering",
+      "mode": "Offline",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "location": "JIS College of Engineering",
+      "prize": "TBA",
+      "event_date": "2027-02-05",
+      "days_left": "Applications open",
+      "eligibility": "Open to college students",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://eventopia.in/events/state/west-bengal",
+      "summary": "Convergence-1.0 is a two-day student hackathon hosted by JIS College of Engineering in West Bengal. It provides a platform for engineering students to solve practical technical challenges and develop software projects."
+    },
+    {
       "title": "HackIndia Chennai Overdrive 2027",
       "organizer": "HackIndia",
       "mode": "Offline",
@@ -443,11 +459,11 @@
       "prize": "TBA",
       "event_date": "2027-02-11",
       "days_left": "Registration open",
-      "eligibility": "Indian students and developers",
+      "eligibility": "Indian college students and developers",
       "category": "Undergraduate",
       "domain": "AI/ML",
       "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an offline hackathon event focused on artificial intelligence innovations. Held at Muthayammal Engineering College, it brings together students and developers across India to build AI solutions."
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline AI-focused hackathon taking place at Muthayammal Engineering College. The event challenges students and developers to collaborate and build innovative machine learning solutions over two days."
     },
     {
       "title": "Minefesto 2K27",
