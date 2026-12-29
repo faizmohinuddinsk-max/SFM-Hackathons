@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:08:20.363Z",
+  "updated": "2026-12-29T03:08:45.250Z",
   "hackathons": [
     {
       "title": "CTF – Capture The Flag at Shaastra 2027",
@@ -151,15 +151,15 @@
       "mode": "Offline",
       "city": "Vellore",
       "state": "Tamil Nadu",
-      "location": "VIT Vellore, Vellore, Tamil Nadu",
+      "location": "VIT Vellore",
       "prize": "₹1,00,000 prize pool",
       "event_date": "2027-01-19",
       "days_left": "Registration open",
-      "eligibility": "Student teams and undergraduates",
+      "eligibility": "Student teams",
       "category": "Undergraduate",
       "domain": "Hardware",
       "url": "https://devhunt.org/hackathons/hardware",
-      "summary": "This is a 36-hour hardware-plus-software hackathon where student teams build working prototypes for industry problem statements. Participants get hands-on experience integrating physical embedded hardware with software solutions."
+      "summary": "SELECT Makeathon 2027 is a 36-hour hardware-plus-software hackathon hosted at VIT Vellore. Participating student teams build working prototypes for real-world industry problem statements."
     },
     {
       "title": "Diversion 2k27",
@@ -354,6 +354,22 @@
       "summary": "Innerve 11th Edition is an intense physical build sprint bringing together collegiate teams from across India. The competition challenges participants to build innovative solutions spanning AI, Cyber Security, and FinTech."
     },
     {
+      "title": "FCRIT Hardware Hackathon",
+      "organizer": "EESA, ISLE and IEEE Student Branch, FCRIT",
+      "mode": "Offline",
+      "city": "Navi Mumbai",
+      "state": "",
+      "location": "FCRIT Vashi",
+      "prize": "₹75,000 cash prize pool",
+      "event_date": "2027-01-29",
+      "days_left": "Registration open",
+      "eligibility": "Indian undergraduates",
+      "category": "Undergraduate",
+      "domain": "Hardware",
+      "url": "https://devhunt.org/hackathons/hardware",
+      "summary": "This 24-hour on-campus hardware hackathon challenges shortlisted student teams to build physical prototypes at FCRIT Vashi. Participants focus on hardware innovation and practical prototype development."
+    },
+    {
       "title": "REFRACT 1.0 Hackathon",
       "organizer": "University of Engineering and Management, Kolkata",
       "mode": "Offline",
@@ -394,12 +410,12 @@
       "location": "University of Engineering and Management, Kolkata",
       "prize": "TBA",
       "event_date": "2027-01-30",
-      "days_left": "Registration open",
+      "days_left": "Applications open",
       "eligibility": "Undergraduate and engineering students",
       "category": "Undergraduate",
       "domain": "Software",
-      "url": "https://eventopia.in/events/city/kolkata/hackathons",
-      "summary": "REFRACT 1.0 is an offline student hackathon hosted by the University of Engineering and Management in Kolkata. The event brings together student participants to collaborate and build tech solutions over a multi-day competition."
+      "url": "https://eventopia.in/events/state/west-bengal",
+      "summary": "REFRACT 1.0 is a college hackathon hosted at the University of Engineering and Management in Kolkata. The event challenges students to build creative tech solutions over a multi-day coding session."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -443,11 +459,11 @@
       "prize": "TBA",
       "event_date": "2027-02-05",
       "days_left": "Applications open",
-      "eligibility": "Open to college students",
+      "eligibility": "Open to students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "Convergence-1.0 is a two-day student hackathon hosted by JIS College of Engineering in West Bengal. It provides a platform for engineering students to solve practical technical challenges and develop software projects."
+      "summary": "Convergence-1.0 is an offline hackathon organized by JIS College of Engineering. It brings together student developers to solve real-world challenges through technology and code."
     },
     {
       "title": "HackIndia Chennai Overdrive 2027",
