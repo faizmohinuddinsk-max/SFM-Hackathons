@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:08:45.250Z",
+  "updated": "2026-12-31T01:14:37.663Z",
   "hackathons": [
     {
       "title": "CTF – Capture The Flag at Shaastra 2027",
@@ -75,11 +75,11 @@
       "prize": "TBA",
       "event_date": "2027-01-10",
       "days_left": "Registration open",
-      "eligibility": "Student builders across India",
+      "eligibility": "Student builders across AI, full-stack web, developer tools, and open source",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://newtonslobby.com",
-      "summary": "Winter of Code 6.0 is an online student hackathon welcoming builders across AI, full-stack web, developer tools, and open-source software. Participants build practical technology solutions and collaborate online via Devfolio."
+      "summary": "Winter of Code 6.0 is an online student hackathon hosted via Devfolio focusing on open-source software and web technology. Student builders collaborate across tracks including artificial intelligence, full-stack web development, and developer tools."
     },
     {
       "title": "GENISYS 2027 – Agentic AI Hackathon",
@@ -155,11 +155,27 @@
       "prize": "₹1,00,000 prize pool",
       "event_date": "2027-01-19",
       "days_left": "Registration open",
-      "eligibility": "Student teams",
+      "eligibility": "Undergraduate students",
       "category": "Undergraduate",
       "domain": "Hardware",
       "url": "https://devhunt.org/hackathons/hardware",
-      "summary": "SELECT Makeathon 2027 is a 36-hour hardware-plus-software hackathon hosted at VIT Vellore. Participating student teams build working prototypes for real-world industry problem statements."
+      "summary": "SELECT Makeathon 2027 is a 36-hour hardware-plus-software hackathon hosted at VIT Vellore. Student teams develop working physical prototypes for real-world industry problem statements."
+    },
+    {
+      "title": "HACKFEST 2027 – National Hackathon & CTF",
+      "organizer": "IILM University",
+      "mode": "Offline",
+      "city": "",
+      "state": "",
+      "location": "IILM University",
+      "prize": "Cash Prizes",
+      "event_date": "2027-01-19",
+      "days_left": "Registration open",
+      "eligibility": "Students and developers across India",
+      "category": "Undergraduate",
+      "domain": "Cybersecurity",
+      "url": "https://www.startupgrantsindia.com/competitions/hackfest-2027-national-hackathon-ctf",
+      "summary": "HACKFEST 2027 is a national-level competition hosted by IILM University. The event features a traditional product-building hackathon alongside a Capture The Flag (CTF) cybersecurity challenge."
     },
     {
       "title": "Diversion 2k27",
@@ -408,14 +424,14 @@
       "city": "Kolkata",
       "state": "West Bengal",
       "location": "University of Engineering and Management, Kolkata",
-      "prize": "TBA",
+      "prize": "₹45,000",
       "event_date": "2027-01-30",
-      "days_left": "Applications open",
-      "eligibility": "Undergraduate and engineering students",
+      "days_left": "Registration open",
+      "eligibility": "Open to college and engineering students",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "REFRACT 1.0 is a college hackathon hosted at the University of Engineering and Management in Kolkata. The event challenges students to build creative tech solutions over a multi-day coding session."
+      "summary": "REFRACT 1.0 is an offline hackathon organized by the University of Engineering and Management in Kolkata. Participants compete to build innovative software solutions and technology projects."
     },
     {
       "title": "HACKSPRINT 3.0 2027",
@@ -458,12 +474,12 @@
       "location": "JIS College of Engineering",
       "prize": "TBA",
       "event_date": "2027-02-05",
-      "days_left": "Applications open",
-      "eligibility": "Open to students",
+      "days_left": "Registration open",
+      "eligibility": "Open to students and engineering undergraduates",
       "category": "Undergraduate",
       "domain": "Software",
       "url": "https://eventopia.in/events/state/west-bengal",
-      "summary": "Convergence-1.0 is an offline hackathon organized by JIS College of Engineering. It brings together student developers to solve real-world challenges through technology and code."
+      "summary": "Convergence-1.0 is a student hackathon organized by JIS College of Engineering in West Bengal. The competition challenges participants to collaborate and develop creative technical solutions."
     },
     {
       "title": "HackIndia Chennai Overdrive 2027",
@@ -474,12 +490,12 @@
       "location": "Muthayammal Engineering College",
       "prize": "TBA",
       "event_date": "2027-02-11",
-      "days_left": "Registration open",
-      "eligibility": "Indian college students and developers",
+      "days_left": "Registration open until 10 Feb 2027",
+      "eligibility": "Indian students and developers",
       "category": "Undergraduate",
       "domain": "AI/ML",
-      "url": "https://velona.in/blog/upcoming-ai-hackathons-india-2026",
-      "summary": "HackIndia Chennai Overdrive 2027 is an offline AI-focused hackathon taking place at Muthayammal Engineering College. The event challenges students and developers to collaborate and build innovative machine learning solutions over two days."
+      "url": "https://www.velona.in/blog/upcoming-ai-hackathons-india-2026",
+      "summary": "HackIndia Chennai Overdrive 2027 is an offline AI hackathon held at Muthayammal Engineering College. The event challenges student developers to build innovative solutions using artificial intelligence and machine learning."
     },
     {
       "title": "Minefesto 2K27",
@@ -496,6 +512,22 @@
       "domain": "Software",
       "url": "https://techsnap.in/hackathons/genarrative-clash-814faa81",
       "summary": "Minefesto 2K27 is an offline hackathon hosted in Kolkata, West Bengal. It offers student developers a platform to collaborate and build innovative software projects."
+    },
+    {
+      "title": "CODERAVE 2.0",
+      "organizer": "SLIET",
+      "mode": "Offline",
+      "city": "Longowal",
+      "state": "Punjab",
+      "location": "SLIET Campus",
+      "prize": "TBA",
+      "event_date": "2027-02-13",
+      "days_left": "Registration open",
+      "eligibility": "College and university student teams across India",
+      "category": "Undergraduate",
+      "domain": "Software",
+      "url": "https://coderave.in",
+      "summary": "CODERAVE 2.0 is a national-level hybrid hackathon that combines remote idea pitching with an intensive 24-hour open-source sprint. Shortlisted student teams develop, test, and demonstrate functional prototypes to compete for top honors."
     },
     {
       "title": "INCEPTRIX 3.0",
